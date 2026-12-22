@@ -1,0 +1,182 @@
+/* GENERAL */
+
+html, body {
+	margin:0px;
+	padding:0px;
+	color:#DDDDDD;
+	font-size:16px;
+	font-family:sans-serif;
+}
+
+p {
+	margin:0px 0px 15px;
+}
+
+p:last-of-type {
+	margin:0px;
+}
+
+/* PAGE CONTENT */
+
+body {
+	background:#181818;
+	text-shadow:0px 2px 3px #000000;
+}
+
+.content {
+	margin:0px auto;
+	padding:25px;
+	max-width:1000px;
+}
+
+a {
+	color:#FFBB00;
+	text-decoration:none;
+}
+
+a:hover, a:focus {
+	color:#FFD419;
+	text-decoration:underline 0.1em;
+	text-underline-offset:0.1em;
+}
+
+.main a {
+	box-shadow:0px 2px 3px #000000;
+	border-radius:3px;
+	background:#FFBB00;
+	padding:4px 8px;
+	color:#181818;
+	text-shadow:none;
+}
+
+.main a:hover, .main a:focus {
+	background:#FFD419;
+}
+
+/* HEADER */
+
+#header {
+	display:flex;
+	position:relative;
+	justify-content:center;
+	align-items:center;
+	z-index:1;
+	box-shadow:0px 0px 15px #000000;
+	border-top:2px solid #454545;
+	border-bottom:2px solid #7B7B7B;
+	background:linear-gradient(180deg, #282828, #181818);
+	padding:15px 25px;
+}
+
+#header img {
+	height:75px;
+}
+
+/* MAIN */
+
+#main {
+	display:flex;
+	position:relative;
+	justify-content:center;
+	align-items:center;
+	border-bottom:2px solid #7B7B7B;
+	padding:30px 25px;
+}
+
+#main:before {
+	position:absolute;
+	opacity:0.5;
+	mask-image:linear-gradient(0deg, transparent, #000000);
+	inset:0px;
+	background:url("../images/banner.png") center;
+	image-rendering:pixelated;
+	content:"";
+}
+
+#game {
+	position:relative;
+	box-shadow:0px 0px 15px #000000;
+	border:2px solid #7B7B7B;
+	background:#181818;
+	aspect-ratio:32 / 25;
+	width:100%;
+	max-width:640px;
+}
+
+#game>* {
+	display:block;
+	width:100%;
+	height:100%;
+}
+
+/* DESCRIPTION */
+
+#description {
+	box-shadow:0px 0px 15px #000000;
+	font-size:20px;
+}
+
+#description>div {
+	display:flex;
+	align-items:center;
+	gap:25px;
+}
+
+#description img {
+	flex-shrink:0;
+}
+
+@media (max-width:1000px) {
+	#description>div  {
+		flex-direction:column;
+		justify-content:center;
+	}
+}
+
+/* LINKS */
+
+#links {
+	border-top:2px solid #454545;
+	background:linear-gradient(180deg, #282828, #181818);
+}
+
+#links div {
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	gap:8px;
+}
+
+#links span.main {
+	margin:4px 0px;
+}
+
+#links span:after {
+	margin-left:8px;
+	content:"•";
+}
+
+#links span:last-of-type:after {
+	content:"";
+}
+
+@media (max-width:1000px) {
+	#links {
+		display:flex;
+	}
+
+	#links div  {
+		flex-direction:column;
+		align-items:flex-start;
+	}
+
+	#links span:before {
+		margin-right:8px;
+		content:"•";
+	}
+
+	#links span:after {
+		margin-left:unset;
+		content:"";
+	}
+}

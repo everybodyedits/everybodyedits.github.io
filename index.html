@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Everybody Edits</title>
+		<meta property="og:title" content="Everybody Edits" />
+
+		<meta name="description" content="Everybody Edits is a 2D platforming sandbox game where anyone can edit, playable right within your browser! Players can create worlds of their own, or play in levels made by others." />
+		<meta property="og:description" content="Everybody Edits is a 2D platforming sandbox game where anyone can edit, playable right within your browser! Players can create worlds of their own, or play in levels made by others." />
+		<meta property="og:image" content="/images/smiley.png" />
+		<meta name="theme-color" content="#FFBB00" />
+
+		<link rel="apple-touch-icon" sizes="180x180" href="/images/smiley.png" />
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<link rel="stylesheet" href="styles/main.css">
+		<script src="scripts/main.js"></script>
+		<script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+	</head>
+
+	<body>
+		<div id="header">
+			<img src="images/logo.png" alt="Everybody Edits" />
+		</div>
+
+		<div id="main">
+			<div id="game"></div>
+		</div>
+
+		<div id="description">
+			<div class="content">
+				<img src="images/blocks.png" alt="Blocks" />
+				
+				<div>
+					<p><b><i>Everybody Edits</i></b> is a 2D platforming sandbox game where anyone can edit. Players can create worlds of their own, or play in levels made by others. There is no real goal in the game, rather it acts as a sandbox where users can create experiences for each other.</p>
+
+					<p>Previously available as a real-time multiplayer Flash game, this version of <i>Everybody Edits</i> offers an offline experience.</p>
+				</div>
+			</div>
+		</div>
+
+		<div id="links">
+			<div class="content">
+				<span class="main"><a href="https://github.com/Seb-135/ee-offline/releases/tag/v1.0" title="Everybody Edits Offline on GitHub" target="_blank">Download Client</a></span>
+				<span class="main"><a href="https://archive.offlinee.com/" title="EE Web Archive" target="_blank">Level Portal</a></span>
+				<span><a href="https://forums.everybodyedits.com/" title="Everybody Edits Forums" target="_blank">Forums</a></span>
+				<span><a href="https://wiki.everybodyedits.com/" title="Everybody Edits Wiki" target="_blank">Wiki</a></span>
+				<span><a href="https://everybodyedits.wordpress.com/" title="Everybody Edits Blog" target="_blank">Blog</a></span>
+			</div>
+		</div>
+	</body>
+
+	<script>
+		window.addEventListener("load", () => {
+			const ruffle = window.RufflePlayer.newest();
+			const player = ruffle.createPlayer();
+
+			document.getElementById("game").appendChild(player);
+
+			player.load("/games/EverybodyEditsMinified.swf");
+		});
+	</script>
+</html>
