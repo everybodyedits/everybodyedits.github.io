@@ -5,6 +5,7 @@ window.RufflePlayer = {
 		splashScreen: false,
 		forceScale: true,
 		forceAlign: true,
-		letterbox: "fullscreen"
+		letterbox: "fullscreen",
+		backgroundColor: "#181818"
 	}
 };
