@@ -40,7 +40,11 @@ a:hover, a:focus {
 	text-underline-offset:0.1em;
 }
 
-.main a {
+a:active {
+	color:#EFA100;
+}
+
+.highlight a {
 	box-shadow:0px 2px 3px #000000;
 	border-radius:3px;
 	background:#FFBB00;
@@ -49,38 +53,18 @@ a:hover, a:focus {
 	text-shadow:none;
 }
 
-.main a:hover, .main a:focus {
+.highlight a:hover, .highlight a:focus {
 	background:#FFD419;
 }
 
-/* HEADER */
-
-#header {
-	display:flex;
-	position:relative;
-	justify-content:center;
-	align-items:center;
-	z-index:1;
-	box-shadow:0px 0px 15px #000000;
-	border-top:2px solid #454545;
-	border-bottom:2px solid #7B7B7B;
-	background:linear-gradient(180deg, #282828, #181818);
-	padding:15px 25px;
-}
-
-#header img {
-	height:75px;
+.highlight a:active {
+	background:#EFA100;
 }
 
 /* MAIN */
 
 #main {
-	display:flex;
 	position:relative;
-	justify-content:center;
-	align-items:center;
-	border-bottom:2px solid #7B7B7B;
-	padding:30px 25px;
 }
 
 #main:before {
@@ -89,11 +73,35 @@ a:hover, a:focus {
 	mask-image:linear-gradient(0deg, transparent, #000000);
 	inset:0px;
 	background:url("../images/banner.png") center;
-	image-rendering:pixelated;
 	content:"";
 }
 
+/* LOGO */
+
+#logo {
+	display:flex;
+	position:relative;
+	justify-content:center;
+	align-items:center;
+	padding:20px 25px 0px;
+}
+
+#logo img {
+	height:75px;
+}
+
+/* GAME */
+
 #game {
+	display:flex;
+	position:relative;
+	justify-content:center;
+	align-items:center;
+	border-bottom:2px solid #7B7B7B;
+	padding:30px 25px;
+}
+
+#player {
 	position:relative;
 	box-shadow:0px 0px 15px #000000;
 	border:2px solid #7B7B7B;
@@ -103,7 +111,7 @@ a:hover, a:focus {
 	max-width:640px;
 }
 
-#game>* {
+#player>* {
 	display:block;
 	width:100%;
 	height:100%;
