@@ -11,12 +11,12 @@ window.RufflePlayer = {
 	}
 };
 
-function loadGame(container, game, width = 640, aspectRatio = "32 / 25") {
+function loadGame(container, game, width = 640, height = 500) {
 	const ruffle = window.RufflePlayer.newest();
 	const player = ruffle.createPlayer();
 
 	container.innerHTML = "";
-	container.setAttribute("style", `--width:${width}px; --aspectRatio:${aspectRatio};`);
+	container.setAttribute("style", `--width:${width}px; --aspectRatio:${width} / ${height};`);
 
 	container.appendChild(player);
 	player.load(game);

@@ -1,11 +1,22 @@
-/* GENERAL */
+/* ======================== */
+/* GENERIC STYLING          */
+/* ======================== */
+
+:root {
+	--contentWidth:1000px;
+}
 
 html, body {
 	margin:0px;
 	padding:0px;
+}
+
+body {
+	background:#181818;
 	color:#DDDDDD;
 	font-size:16px;
 	font-family:sans-serif;
+	text-shadow:0px 2px 3px #000000;
 }
 
 p {
@@ -14,19 +25,6 @@ p {
 
 p:last-of-type {
 	margin:0px;
-}
-
-/* PAGE CONTENT */
-
-body {
-	background:#181818;
-	text-shadow:0px 2px 3px #000000;
-}
-
-.content {
-	margin:0px auto;
-	padding:25px;
-	max-width:1000px;
 }
 
 a {
@@ -61,7 +59,15 @@ a:active {
 	background:#EFA100;
 }
 
-/* MAIN */
+.content {
+	margin:0px auto;
+	padding:25px;
+	max-width:var(--contentWidth);
+}
+
+/* ======================== */
+/* MAIN CONTENT             */
+/* ======================== */
 
 #main {
 	position:relative;
@@ -77,7 +83,9 @@ a:active {
 	content:"";
 }
 
-/* LOGO */
+/* ======================== */
+/* LOGO                     */
+/* ======================== */
 
 #logo {
 	display:flex;
@@ -91,35 +99,43 @@ a:active {
 	height:75px;
 }
 
-/* GAME */
+/* ======================== */
+/* GAME CONTAINER           */
+/* ======================== */
 
 #game {
 	display:flex;
 	position:relative;
 	justify-content:center;
 	align-items:center;
-	border-bottom:2px solid #7B7B7B;
+	margin:0px auto;
 	padding:30px 25px;
+	max-width:var(--contentWidth);
 }
 
-#player {
+#container {
+	--aspectRatio:640 / 500;
+	--width:640px;
 	display:flex;
+	outline:2px solid #7B7B7B;
 	box-shadow:0px 0px 15px #000000;
-	border:2px solid #7B7B7B;
 	background:#000000;
 	aspect-ratio:var(--aspectRatio);
+	max-width:var(--width);
 }
 
-#player, #player>* {
+#container, #container>* {
 	width:100%;
-	max-width:var(--width);
 	height:100%;
 }
 
-/* DESCRIPTION */
+/* ======================== */
+/* DESCRIPTION              */
+/* ======================== */
 
 #description {
 	box-shadow:0px 0px 15px #000000;
+	border-top:2px solid #7B7B7B;
 	font-size:20px;
 }
 
@@ -141,7 +157,9 @@ a:active {
 	}
 }
 
-/* LINKS */
+/* ======================== */
+/* LINKS                    */
+/* ======================== */
 
 #links {
 	border-top:2px solid #454545;
