@@ -102,21 +102,18 @@ a:active {
 	padding:30px 25px;
 }
 
-#player, #player>* {
-	width:100%;
-	max-width:640px;
-	height:100%;
-}
-
 #player {
 	display:flex;
 	box-shadow:0px 0px 15px #000000;
 	border:2px solid #7B7B7B;
 	background:#000000;
+	aspect-ratio:var(--aspectRatio);
 }
 
-#player>* {
-	aspect-ratio:32 / 25;
+#player, #player>* {
+	width:100%;
+	max-width:var(--width);
+	height:100%;
 }
 
 /* DESCRIPTION */
