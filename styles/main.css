@@ -73,6 +73,7 @@ a:active {
 	mask-image:linear-gradient(0deg, transparent, #000000);
 	inset:0px;
 	background:url("../images/banner.png") center;
+	background-size:1920px;
 	content:"";
 }
 
@@ -132,6 +133,7 @@ a:active {
 
 #description img {
 	flex-shrink:0;
+	width:222px;
 }
 
 @media (max-width:1000px) {
