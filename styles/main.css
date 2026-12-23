@@ -19,11 +19,16 @@ body {
 	text-shadow:0px 2px 3px #000000;
 }
 
-p {
+h1 {
+	font-weight:bold;
+	font-size:32px;
+}
+
+h1, p {
 	margin:0px 0px 15px;
 }
 
-p:last-of-type {
+h1:last-child, p:last-child {
 	margin:0px;
 }
 
@@ -42,20 +47,20 @@ a:active {
 	color:#EFA100;
 }
 
-.highlight a {
+a.highlight  {
 	box-shadow:0px 2px 3px #000000;
 	border-radius:3px;
 	background:#FFBB00;
-	padding:4px 8px;
+	padding:3px 6px;
 	color:#181818;
 	text-shadow:none;
 }
 
-.highlight a:hover, .highlight a:focus {
+a.highlight:hover, a.highlight:focus {
 	background:#FFD419;
 }
 
-.highlight a:active {
+a.highlight:active {
 	background:#EFA100;
 }
 
@@ -136,7 +141,6 @@ a:active {
 #description {
 	box-shadow:0px 0px 15px #000000;
 	border-top:2px solid #7B7B7B;
-	font-size:20px;
 }
 
 #description>div {
@@ -158,52 +162,56 @@ a:active {
 }
 
 /* ======================== */
-/* LINKS                    */
+/* FOOTER                   */
 /* ======================== */
 
-#links {
+#footer {
 	border-top:2px solid #454545;
 	background:linear-gradient(180deg, #282828, #181818);
 	font-weight:bold;
 }
 
-#links div {
+#footer>div {
 	display:flex;
 	justify-content:center;
+	gap:25px;
+}
+
+.linkContainer {
+	min-width:250px;
+	font-size:14px;
+}
+
+.linkContainer .title {
+	display:flex;
+	position:relative;
 	align-items:center;
-	gap:8px;
+	gap:4px;
+	margin-bottom:8px;
+	font-size:18px;
 }
 
-#links span.main {
-	margin:4px 0px;
-}
-
-#links span:after {
-	margin-left:8px;
-	content:"•";
-}
-
-#links span:last-of-type:after {
+.linkContainer .title:after {
+	flex:1;
+	background:linear-gradient(90deg, currentColor, transparent);
+	height:2px;
 	content:"";
 }
 
+.linkContainer .links {
+	display:grid;
+	grid-template-columns:repeat(2, 1fr);
+	gap:6px;
+}
+
+.linkContainer .links span:before {
+	margin-right:8px;
+	content:"•";
+}
+
 @media (max-width:1000px) {
-	#links {
-		display:flex;
-	}
-
-	#links div  {
+	#footer>div  {
 		flex-direction:column;
-		align-items:flex-start;
-	}
-
-	#links span:before {
-		margin-right:8px;
-		content:"•";
-	}
-
-	#links span:after {
-		margin-left:unset;
-		content:"";
+		align-items:center;
 	}
 }
