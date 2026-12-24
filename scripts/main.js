@@ -1,4 +1,4 @@
-function loadGame(container, game, width = 640, height = 500, color = "#000000") {
+function loadGame(container, game, width = 640, height = 500, color = "#000000", fonts = "embedded") {
 	window.RufflePlayer.config = {
 			// Remove Ruffle garbage
 			autoplay: "on",
@@ -12,7 +12,7 @@ function loadGame(container, game, width = 640, height = 500, color = "#000000")
 			letterbox: "fullscreen",
 
 			// Fixes some fonts rendering weird, apparently experimental
-			deviceFontRenderer: "canvas",
+			deviceFontRenderer: fonts,
 
 			// Flash background color
 			backgroundColor: color,
