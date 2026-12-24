@@ -13,15 +13,15 @@
 		<link rel="apple-touch-icon" sizes="180x180" href="/images/smiley.png" />
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 
-		<link rel="stylesheet" href="styles/main.css">
-		<script src="scripts/main.js"></script>
+		<link rel="stylesheet" href="/styles/main.css">
+		<script src="/scripts/main.js"></script>
 		<script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
 	</head>
 
 	<body>
 		<div id="main">
 			<div id="logo">
-				<a href="/" title="Everybody Edits"><img src="images/logo.png" alt="Everybody Edits" /></a>
+				<a href="/" title="Everybody Edits"><img src="/images/logo.png" alt="Everybody Edits" /></a>
 			</div>
 
 			<div id="game">
@@ -31,7 +31,7 @@
 
 		<div id="description">
 			<div class="content">
-				<img src="images/blocks.png" alt="Blocks" />
+				<img src="/images/blocks.png" alt="Blocks" />
 				
 				<div>
 					<h1>Welcome to Everybody Edits!</h1>
@@ -62,7 +62,7 @@
 					<div class="title">Community Tools</div>
 					<div class="links">
 						<span><a class="highlight" href="https://archive.offlinee.com/" title="EE Web Archive by 0176" target="_blank">World Archive</a></span>
-						<span><a href="downloads/EEOditor.exe" title="EEOditor by Capasha" target="_blank">EEOditor</a></span>
+						<span><a href="/downloads/EEOditor.exe" title="EEOditor by Capasha" target="_blank">EEOditor</a></span>
 					</div>
 				</div>
 			</div>
@@ -71,7 +71,7 @@
 
 	<script>
 		document.addEventListener("DOMContentLoaded", function () {
-			loadGame(document.getElementById("container"), "games/EverybodyEditsMinified.swf", 640, 500, "#000000");
+			loadGame(document.getElementById("container"), "/games/EverybodyEditsMinified.swf", 640, 500, "#000000");
 		});
 	</script>
 </html>
