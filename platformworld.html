@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+		<title>Everybody Edits - Multiplayer Platformworld</title>
+		<meta property="og:title" content="Everybody Edits - Multiplayer Platformworld" />
+
+		<meta name="description" content="Everybody Edits is a 2D platforming sandbox game where anyone can edit, playable right within your browser! Players can create worlds of their own, or play in levels made by others." />
+		<meta property="og:description" content="Everybody Edits is a 2D platforming sandbox game where anyone can edit, playable right within your browser! Players can create worlds of their own, or play in levels made by others." />
+		<meta property="og:image" content="/images/smiley.png" />
+		<meta name="theme-color" content="#FFBB00" />
+
+		<link rel="apple-touch-icon" sizes="180x180" href="/images/smiley.png" />
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<link rel="stylesheet" href="/styles/main.css">
+		<script src="/scripts/main.js"></script>
+		<script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+	</head>
+
+	<body>
+		<div id="main" class="platformworld">
+			<div id="logo">
+				<a href="/" title="Everybody Edits"><img src="/images/logo.png" alt="Everybody Edits" /></a>
+			</div>
+
+			<div id="game">
+				<div id="container"></div>
+			</div>
+		</div>
+
+		<div id="description">
+			<div class="content">
+				<img src="/images/platformworld/feature.png" alt="Feature image" />
+				
+				<div>
+					<h1>Humble beginnings</h1>
+
+					<p><b><i>Multiplayer Platformworld</i></b> is the direct predecessor to <i>Everybody Edits</i>, uploaded to Nonoba and Newgrounds on March 1, 2010. Created as a test for PlayerIO's real-time multiplayer capabilities, the game is a very rudimentary sandbox platformer.</p>
+
+					<p>Over a decade later, <i>Multiplayer Platformworld</i> has been <a href="https://github.com/everybodyedits/platformworld" title="Multiplayer Platformworld source" target="_blank">decompiled and modified</a> to support offline singleplayer. Hooray!</p>
+
+					<p>Interested in learning more? This game has an <a href="https://wiki.everybodyedits.com/Multiplayer_Platformworld" title="Everybody Edits Wiki" target="_blank">Everybody Edits Wiki article</a>!</p>
+				</div>
+			</div>
+		</div>
+
+		<div id="footer">
+			<div class="content">
+				<div class="linkContainer">
+					<div class="title">Other Stuff</div>
+					<div class="links">
+						<span><a class="highlight" href="/platformworld" title="Multiplayer Platformworld">Multiplayer Platformworld</a></span>
+					</div>
+				</div>
+
+				<div class="linkContainer">
+					<div class="title">Everybody Edits</div>
+					<div class="links double">
+						<span><a class="highlight" href="https://github.com/Seb-135/ee-offline/releases/latest" title="Everybody Edits Offline" target="_blank">Download</a></span>
+						<span><a href="https://everybodyedits.com/" title="Everybody Edits" target="_blank">Website</a></span>
+						<span><a href="https://forums.everybodyedits.com/" title="Everybody Edits Forums" target="_blank">Forums</a></span>
+						<span><a href="https://wiki.everybodyedits.com/" title="Everybody Edits Wiki" target="_blank">Wiki</a></span>
+						<span><a href="https://everybodyedits.wordpress.com/" title="Everybody Edits Blog" target="_blank">Blog</a></span>
+					</div>
+				</div>
+
+				<div class="linkContainer">
+					<div class="title">Community Tools</div>
+					<div class="links double">
+						<span><a class="highlight" href="https://archive.offlinee.com/" title="EE Web Archive by 0176" target="_blank">World Archive</a></span>
+						<span><a href="/downloads/EEOditor.exe" title="EEOditor by Capasha" target="_blank">EEOditor</a></span>
+					</div>
+				</div>
+			</div>
+		</div>
+	</body>
+
+	<script>
+		document.addEventListener("DOMContentLoaded", function () {
+			loadGame(document.getElementById("container"), "/games/platformworld.swf", 640, 496, "#222222");
+		});
+	</script>
+</html>

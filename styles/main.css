@@ -82,7 +82,6 @@ a.highlight:active {
 #main.full {
 	display:flex;
 	flex-direction:column;
-	width:100vw;
 	height:100vh;
 }
 
@@ -95,9 +94,12 @@ a.highlight:active {
 	opacity:0.5;
 	mask-image:linear-gradient(0deg, transparent, #000000);
 	inset:0px;
-	background:url("../images/banner.png") center;
-	background-size:1920px;
+	background:url("../images/main/banner.png") center / 1920px;
 	content:"";
+}
+
+#main.platformworld:before {
+	background:url("../images/platformworld/banner.png") center / 1920px;
 }
 
 .message {
@@ -224,8 +226,11 @@ a.highlight:active {
 
 .linkContainer .links {
 	display:grid;
-	grid-template-columns:repeat(2, 1fr);
 	gap:6px;
+}
+
+.linkContainer .links.double {
+	grid-template-columns:repeat(2, 1fr);
 }
 
 .linkContainer .links span:before {
