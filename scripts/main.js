@@ -1,17 +1,23 @@
-window.RufflePlayer = {
-	config: {
-		autoplay: "on",
-		unmuteOverlay: "hidden",
-		splashScreen: false,
-		forceScale: true,
-		forceAlign: true,
-		letterbox: "fullscreen",
-		backgroundColor: "#000000",
-		allowFullscreen: true
-	}
-};
+function loadGame(container, game, width = 640, height = 500, color = "#000000") {
+	window.RufflePlayer.config = {
+			// Remove Ruffle garbage
+			autoplay: "on",
+			unmuteOverlay: "hidden",
+			splashScreen: false,
 
-function loadGame(container, game, width = 640, height = 500) {
+			// Accomodate for fullscreen
+			allowFullscreen: true,
+			forceScale: true,
+			forceAlign: true,
+			letterbox: "fullscreen",
+
+			// Fixes some fonts rendering weird, apparently experimental
+			deviceFontRenderer: "canvas",
+
+			// Flash background color
+			backgroundColor: color,
+	};
+	
 	const ruffle = window.RufflePlayer.newest();
 	const player = ruffle.createPlayer();
 
